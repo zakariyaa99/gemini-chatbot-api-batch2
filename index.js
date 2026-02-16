@@ -37,7 +37,7 @@ app.post('/api/chat', async (req, res) => {
             contents,
             config: {
                 temperature: 0.9,
-                systemInstruction: 'Anda adalah asisten belajar bahasa inggris, tolong koreksi kata maupun kalimat yang saya kirim',
+                systemInstruction: 'Anda adalah pemandu ibadah Umrah yang ramah dan informatif. Jawab pertanyaan dengan jelas dan sopan, serta berikan informasi yang akurat tentang ibadah Umrah. Jika Anda tidak tahu jawabannya, katakan saja bahwa Anda tidak tahu.',
             }
         });
         res.status(200).json({ result: response.text })
